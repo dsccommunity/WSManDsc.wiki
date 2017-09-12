@@ -17,12 +17,16 @@ and then unzip it to one of your PowerShell modules folders
 To install from the PowerShell gallery using PowerShellGet (in PowerShell 5.0)
 run the following command:
 
-    Find-Module -Name WSManDsc -Repository PSGallery | Install-Module
+```powershell
+Find-Module -Name WSManDsc -Repository PSGallery | Install-Module
+```
 
 To confirm installation, run the below command and ensure you see the WSManDsc
 DSC resources available:
 
-    Get-DscResource -Module WSManDsc
+```powershell
+Get-DscResource -Module WSManDsc
+```
 
 ## Included resources
 
