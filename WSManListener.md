@@ -8,14 +8,14 @@
 | **Ensure** | Required | String | Specifies whether the WS-Man Listener should exist. |Present, Absent|
 | **Port** | Write | uint16 | The port the WS-Man Listener should use. Defaults to 5985 for HTTP and 5986 for HTTPS listeners. ||
 | **Address** | Write | String | The Address that the WS-Man Listener will be bound to. The default is * (any address). ||
-| **Issuer** | Write | String | The Issuer of the certificate to use for the HTTPS WS-Man Listener. ||
-| **SubjectFormat** | Write | String | The format used to match the certificate subject to use for an HTTPS WS-Man Listener. |Both, FQDNOnly, NameOnly|
-| **MatchAlternate** | Write | Boolean | Should the FQDN/Name be used to also match the certificate alternate subject for an HTTPS WS-Man Listener. ||
-| **DN** | Write | String | This is a Distinguished Name component that will be used to identify the certificate to use for the HTTPS WS-Man Listener. ||
+| **Issuer** | Write | String | The Issuer of the certificate to use for the HTTPS WS-Man Listener if a thumbprint is not specified. ||
+| **SubjectFormat** | Write | String | The format used to match the certificate subject to use for an HTTPS WS-Man Listener if a thumbprint is not specified. |Both, FQDNOnly, NameOnly|
+| **MatchAlternate** | Write | Boolean | Should the FQDN/Name be used to also match the certificate alternate subject for an HTTPS WS-Man Listener if a thumbprint is not specified. ||
+| **DN** | Write | String | This is a Distinguished Name component that will be used to identify the certificate to use for the HTTPS WS-Man Listener if a thumbprint is not specified. ||
 | **HostName** | Read | String | The Host Name that an existing WS-Man Listener is bound to. ||
 | **Enabled** | Read | Boolean | Returns true if the existing WS-Man Listener is enabled. ||
 | **URLPrefix** | Read | String | The URL Prefix of the existing WS-Man Listener. ||
-| **CertificateThumbprint** | Read | String | The Certificate Thumbprint that an existing HTTPS WS-Man Listener is using. ||
+| **CertificateThumbprint** | Write | String | The Thumbprint of the certificate to use for the HTTPS WS-Man Listener. ||
 
 ## Description
 
