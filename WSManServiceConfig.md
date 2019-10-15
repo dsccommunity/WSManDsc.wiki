@@ -32,19 +32,12 @@ Enable compatibility HTTP and HTTPS listeners, set
 maximum connections to 100, allow CredSSP (not recommended)
 and allow unecrypted WS-Man Sessions (not recommended).
 
-````powershell
-Configuration Example
+```powershell
+Configuration WSManServiceConfig_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module WSManDsc
 
-    Node $NodeName
+    Node localhost
     {
         WSManServiceConfig ServiceConfig
         {
@@ -57,5 +50,5 @@ Configuration Example
         } # End of WSManServiceConfig Resource
     } # End of Node
 } # End of Configuration
-````
+```
 

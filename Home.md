@@ -31,4 +31,5 @@ Get-DscResource -Module WSManDsc
 ## Included resources
 
 - [WSManListener](WSManListener)
+- [WSManConfig](WSManConfig)
 - [WSManServiceConfig](WSManServiceConfig)

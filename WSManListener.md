@@ -41,19 +41,12 @@ will be identified. It must be one of the following:
 This will create or enable an HTTP WS-Man Listener on port 5985.
 configuration Sample_WSManListener_HTTP
 
-````powershell
-Configuration Example
+```powershell
+Configuration WSManListener_HTTP_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module WSManDsc
 
-    Node $NodeName
+    Node localhost
     {
         WSManListener HTTP
         {
@@ -62,7 +55,7 @@ Configuration Example
         } # End of WSManListener Resource
     } # End of Node
 } # End of Configuration
-````
+```
 
 ### Example 2
 
@@ -70,19 +63,12 @@ Create an HTTPS Listener using a LocalMachine certificate that
 is installed and issued by 'CN=CONTOSO.COM Issuing CA, DC=CONTOSO, DC=COM'
 on port 5986.
 
-````powershell
-Configuration Example
+```powershell
+Configuration WSManListener_HTTPS_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module WSManDsc
 
-    Node $NodeName
+    Node localhost
     {
         WSManListener HTTPS
         {
@@ -92,7 +78,7 @@ Configuration Example
         } # End of WSManListener Resource
     } # End of Node
 } # End of Configuration
-````
+```
 
 ### Example 3
 
@@ -100,19 +86,12 @@ Create an HTTPS Listener using a LocalMachine certificate containing a DN matchi
 'O=Contoso Inc, S=Pennsylvania, C=US' that is installed and issued by
 'CN=CONTOSO.COM Issuing CA, DC=CONTOSO, DC=COM' on port 5986.
 
-````powershell
-Configuration Example
+```powershell
+Configuration WSManListener_HTTPS_WithDN_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module WSManDsc
 
-    Node $NodeName
+    Node localhost
     {
         WSManListener HTTPS
         {
@@ -123,7 +102,7 @@ Configuration Example
         } # End of WSManListener Resource
     } # End of Node
 } # End of Configuration
-````
+```
 
 ### Example 4
 
@@ -131,19 +110,12 @@ Create an HTTPS Listener using a LocalMachine certificate with a thumbprint
 matching 'F2BE91E92AF040EF116E1CDC91D75C22F47D7BD6'. The host name in the
 certificate must match the name of the host machine.
 
-````powershell
-Configuration Example
+```powershell
+Configuration WSManListener_HTTPS_WithThumbprint_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module WSManDsc
 
-    Node $NodeName
+    Node localhost
     {
         WSManListener HTTPS
         {
@@ -153,7 +125,7 @@ Configuration Example
         } # End of WSManListener Resource
     } # End of Node
 } # End of Configuration
-````
+```
 
 ### Example 5
 
@@ -163,19 +135,12 @@ certificate does not match the name of the host then the Hostname parameter
 must be specified. In this example the subject in the certificate is
 'WsManListenerCert'.
 
-````powershell
-Configuration Example
+```powershell
+Configuration WSManListener_HTTPS_WithThumbprintAndHostname_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module WSManDsc
 
-    Node $NodeName
+    Node localhost
     {
         WSManListener HTTPS
         {
@@ -186,5 +151,5 @@ Configuration Example
         } # End of WSManListener Resource
     } # End of Node
 } # End of Configuration
-````
+```
 
