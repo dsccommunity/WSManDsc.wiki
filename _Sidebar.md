@@ -1,7 +1,7 @@
 # WSManDsc Module
-
+ 
 - [Home](Home)
-- [Setting up Gulp for tests](Running-Gulp-based-tests)
-- [WSManListener](WSManListener)
+- [Running-Gulp-based-tests](Running-Gulp-based-tests)
 - [WSManConfig](WSManConfig)
+- [WSManListener](WSManListener)
 - [WSManServiceConfig](WSManServiceConfig)

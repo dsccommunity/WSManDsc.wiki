@@ -1,12 +1,14 @@
 # Welcome to the WSManDsc wiki
 
+<sup>*WSManDsc v3.2.0-preview0002*</sup>
+
 Here you will find all the information you need to make use of the WSManDsc
 DSC resources, including details of the resources that are available, current
 capabilities and known issues, and information to help plan a DSC based
 implementation of WSManDsc.
 
 Please leave comments, feature requests, and bug reports in then
-[issues section](../issues) for this module.
+[issues section](https://github.com/dsccommunity/WSManDsc/issues) for this module.
 
 ## Getting started
 
@@ -28,8 +30,6 @@ DSC resources available:
 Get-DscResource -Module WSManDsc
 ```
 
-## Included resources
+## Change Log
 
-- [WSManListener](WSManListener)
-- [WSManConfig](WSManConfig)
-- [WSManServiceConfig](WSManServiceConfig)
+A full list of changes in each version can be found in the [change log](https://github.com/dsccommunity/WSManDsc/blob/master/CHANGELOG.md).
