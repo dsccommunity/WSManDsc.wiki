@@ -1,6 +1,6 @@
 # Welcome to the WSManDsc wiki
 
-<sup>*WSManDsc v3.2.0-preview0002*</sup>
+<sup>*WSManDsc v3.2.0-preview0003*</sup>
 
 Here you will find all the information you need to make use of the WSManDsc
 DSC resources, including details of the resources that are available, current
@@ -32,4 +32,4 @@ Get-DscResource -Module WSManDsc
 
 ## Change Log
 
-A full list of changes in each version can be found in the [change log](https://github.com/dsccommunity/WSManDsc/blob/master/CHANGELOG.md).
+A full list of changes in each version can be found in the [change log](https://github.com/dsccommunity/WSManDsc/blob/main/CHANGELOG.md).
