@@ -4,12 +4,12 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Transport** | Key | String | The transport type of WS-Man Listener. | HTTP, HTTPS |
-| **Ensure** | Required | String | Specifies whether the WS-Man Listener should exist. | Present, Absent |
+| **Transport** | Key | String | The transport type of WS-Man Listener. | `HTTP`, `HTTPS` |
+| **Ensure** | Required | String | Specifies whether the WS-Man Listener should exist. | `Present`, `Absent` |
 | **Port** | Write | UInt16 | The port the WS-Man Listener should use. Defaults to 5985 for HTTP and 5986 for HTTPS listeners. | |
 | **Address** | Write | String | The Address that the WS-Man Listener will be bound to. The default is * (any address). | |
 | **Issuer** | Write | String | The Issuer of the certificate to use for the HTTPS WS-Man Listener if a thumbprint is not specified. | |
-| **SubjectFormat** | Write | String | The format used to match the certificate subject to use for an HTTPS WS-Man Listener if a thumbprint is not specified. | Both, FQDNOnly, NameOnly |
+| **SubjectFormat** | Write | String | The format used to match the certificate subject to use for an HTTPS WS-Man Listener if a thumbprint is not specified. | `Both`, `FQDNOnly`, `NameOnly` |
 | **MatchAlternate** | Write | Boolean | Should the FQDN/Name be used to also match the certificate alternate subject for an HTTPS WS-Man Listener if a thumbprint is not specified. | |
 | **DN** | Write | String | This is a Distinguished Name component that will be used to identify the certificate to use for the HTTPS WS-Man Listener if a thumbprint is not specified. | |
 | **Hostname** | Write | String | The host name that a HTTPS WS-Man Listener will be bound to. If not specified it will default to the computer name of the node. | |
