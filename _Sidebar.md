@@ -1,7 +1,7 @@
-# WSManDsc Module
- 
-- [Home](Home)
-- [Running-Gulp-based-tests](Running-Gulp-based-tests)
+﻿[Home](Home)
+
+### General
+
 - [WSManConfig](WSManConfig)
 - [WSManListener](WSManListener)
 - [WSManServiceConfig](WSManServiceConfig)
