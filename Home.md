@@ -1,6 +1,6 @@
 # Welcome to the WSManDsc wiki
 
-<sup>*WSManDsc v3.2.0-preview0006*</sup>
+<sup>*WSManDsc v3.2.0-preview0007*</sup>
 
 Here you will find all the information you need to make use of the WSManDsc
 DSC resources, including details of the resources that are available, current
