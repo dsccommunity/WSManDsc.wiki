@@ -1,6 +1,6 @@
 ﻿[Home](Home)
 
-### General
+### Resources
 
 - [WSManConfig](WSManConfig)
 - [WSManListener](WSManListener)

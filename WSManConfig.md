@@ -1,13 +1,11 @@
-# WSManConfig
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes' | `Yes` |
+| **MaxBatchItems** | Write | UInt32 | Specifies the WS-Man maximum batch items. The minimum value is 1 and the maximum is 4294967295. | |
 | **MaxEnvelopeSizekb** | Write | UInt32 | Specifies the WS-Man maximum envelope size in KB. The minimum value is 32 and the maximum is 4294967295. | |
 | **MaxTimeoutms** | Write | UInt32 | Specifies the WS-Man maximum timeout in milliseconds. The minimum value is 500 and the maximum is 4294967295. | |
-| **MaxBatchItems** | Write | UInt32 | Specifies the WS-Man maximum batch items. The minimum value is 1 and the maximum is 4294967295. | |
 
 ## Description
 
@@ -38,4 +36,6 @@ Configuration WSManConfig_Config
     } # End of Node
 } # End of Configuration
 ```
+
+
 
