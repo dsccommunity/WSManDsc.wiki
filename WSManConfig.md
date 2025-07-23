@@ -2,14 +2,15 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes' | `Yes` |
-| **MaxBatchItems** | Write | UInt32 | Specifies the WS-Man maximum batch items. The minimum value is 1 and the maximum is 4294967295. | |
-| **MaxEnvelopeSizekb** | Write | UInt32 | Specifies the WS-Man maximum envelope size in KB. The minimum value is 32 and the maximum is 4294967295. | |
-| **MaxTimeoutms** | Write | UInt32 | Specifies the WS-Man maximum timeout in milliseconds. The minimum value is 500 and the maximum is 4294967295. | |
+| **IsSingleInstance** | Key | System.String | Specifies the resource is a single instance, the value must be 'Yes'. | `Yes` |
+| **MaxBatchItems** | Write | System.UInt32 | Specifies the WS-Man maximum batch items. The minimum value is 1 and the maximum is 4294967295. | |
+| **MaxEnvelopeSizekb** | Write | System.UInt32 | Specifies the WS-Man maximum envelope size in KB. The minimum value is 32 and the maximum is 4294967295. | |
+| **MaxTimeoutms** | Write | System.UInt32 | Specifies the WS-Man maximum timeout in milliseconds. The minimum value is 500 and the maximum is 4294967295. | |
+| **Reasons** | Read | WSManReason[] | Returns the reason a property is not in desired state. | |
 
 ## Description
 
-This resource is used to configure general WS-Man settings.
+This resource is used to edit WS-Management configuration.
 
 ## Examples
 
@@ -36,6 +37,5 @@ Configuration WSManConfig_Config
     } # End of Node
 } # End of Configuration
 ```
-
 
 
